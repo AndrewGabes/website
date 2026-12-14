@@ -109,6 +109,8 @@ footer{color:#9da2c4;padding:25px 0;display:flex;justify-content:space-between;g
 .stage{width:100%;height:calc(var(--card-h) * 1.11);position:relative;transition:--accent .55s;margin:clamp(30px,5svh,68px) 0 clamp(25px,4svh,50px);outline-offset:-4px}
 .stage:focus-visible{outline:none}
 .stage:focus-visible .front .face{outline:3px solid #a2f5ff;outline-offset:4px}
+/* The glow extends past the wheel and can overlap the controls below it. */
+.stage::before,.orbit{pointer-events:none}
 .stage::before{content:"";position:absolute;inset:-24% 0;background:radial-gradient(ellipse 38% 58% at center,color-mix(in srgb,var(--accent) 23%,transparent),transparent)}
 .orbit{position:absolute;width:min(115%,1750px);height:55%;top:44%;left:50%;transform:translateX(-50%);border-radius:50%;border:1px solid #999bff3b;box-shadow:0 0 26px #9876ff0f,inset 0 0 22px #9876ff0f}
 .orbit::before,.orbit::after{content:"";position:absolute;border-radius:50%;border:1px dashed #898cf333;inset:-10% -4%}
@@ -196,8 +198,9 @@ footer{color:#9da2c4;padding:25px 0;display:flex;justify-content:space-between;g
 #dots button:hover::before{background:#d8d4ff}
 #dots button[aria-pressed=true]{width:38px}
 #dots button[aria-pressed=true]::before{background:#ac93ff;width:26px;box-shadow:0 0 12px #946eff78}
-.wheel-links{gap:22px;margin-top:clamp(14px,2.2svh,28px);font-size:.94rem;font-weight:550;color:#ced0e9}
+.wheel-links{position:relative;gap:22px;margin-top:clamp(14px,2.2svh,28px);font-size:.94rem;font-weight:550;color:#ced0e9}
 .wheel-links>*{padding-block:8px}
+.wheel-links button,.wheel-links a{min-height:44px}
 .wheel-links .icon{color:#bbaaff;width:18px;height:18px}
 #card-motion{min-width:8.2em}
 .stage:not(.motion-on)~.wheel-links #card-motion{color:#bda6ff}
