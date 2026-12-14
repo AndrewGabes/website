@@ -2,124 +2,142 @@
   "questions": [
     {
       "id": "interests",
-      "question": "What are your main areas of interest?",
+      "question": "Which projects would you sign up for?",
       "type": "checkbox",
       "choices": [
-        { "text": "Technology", "strands": ["ICT", "STEM"] },
-        { "text": "Business", "strands": ["ABM", "STEM"] },
-        { "text": "Science", "strands": ["STEM"] },
-        { "text": "Arts and Humanities", "strands": ["HUMSS"] },
-        { "text": "Sports", "strands": ["GAS", "MARITIME"] },
-        { "text": "Entrepreneurship", "strands": ["ABM"] },
-        { "text": "Navigation and Marine Sciences", "strands": ["MARITIME"] }
+        {"text":"Build a solar-powered boat","strands":["stem","maritime"]},
+        {"text":"Code a multiplayer game","strands":["ict","stem"]},
+        {"text":"Launch a local food brand","strands":["abm","he"]},
+        {"text":"Chart an island voyage","strands":["maritime","gas"]},
+        {"text":"Run a weekend bakery","strands":["he","abm"]},
+        {"text":"Design a school festival","strands":["gas","humss"]},
+        {"text":"Record a documentary","strands":["humss","ict"]}
       ]
     },
     {
       "id": "skills",
-      "question": "What skills do you possess or want to develop?",
+      "question": "What do you want to get better at?",
       "type": "checkbox",
       "choices": [
-        { "text": "Mathematics", "strands": ["STEM", "ABM", "MARITIME"] },
-        { "text": "Communication", "strands": ["HUMSS", "ABM"] },
-        { "text": "Critical Thinking", "strands": ["STEM", "GAS"] },
-        { "text": "Problem Solving", "strands": ["STEM", "ICT", "MARITIME"] },
-        { "text": "Leadership", "strands": ["ABM", "HUMSS", "MARITIME"] },
-        { "text": "Innovation", "strands": ["ICT", "STEM"] }
+        {"text":"Using digital maps","strands":["maritime","ict"]},
+        {"text":"Planning community events","strands":["gas","he"]},
+        {"text":"Modeling ocean currents","strands":["stem","maritime"]},
+        {"text":"Negotiating a deal","strands":["abm","humss"]},
+        {"text":"Pricing handmade goods","strands":["he","abm"]},
+        {"text":"Telling a story","strands":["humss","gas"]},
+        {"text":"Debugging tricky problems","strands":["ict","stem"]}
       ]
     },
     {
       "id": "career-goals",
-      "question": "What career path do you see yourself pursuing?",
+      "question": "Pick a job to try for a day.",
       "type": "radio",
       "choices": [
-        { "text": "Engineer", "strands": ["STEM"] },
-        { "text": "Accountant", "strands": ["ABM"] },
-        { "text": "Scientist", "strands": ["STEM"] },
-        { "text": "Business Owner", "strands": ["ABM"] },
-        { "text": "Artist", "strands": ["HUMSS"] },
-        { "text": "Teacher", "strands": ["HUMSS"] },
-        { "text": "Seafarer", "strands": ["MARITIME"] }
+        {"text":"Travel journalist","strands":["humss","maritime"]},
+        {"text":"Café owner","strands":["abm","he"]},
+        {"text":"Museum educator","strands":["gas","humss"]},
+        {"text":"Retail app designer","strands":["ict","abm"]},
+        {"text":"Culinary instructor","strands":["he","gas"]},
+        {"text":"Computer scientist","strands":["stem","ict"]},
+        {"text":"Ship captain","strands":["maritime","stem"]}
       ]
     },
     {
       "id": "environment",
-      "question": "Which work environment do you prefer?",
+      "question": "Where would you spend a free afternoon?",
       "type": "radio",
       "choices": [
-        { "text": "Office", "strands": ["ABM", "HUMSS", "ICT"] },
-        { "text": "Laboratory", "strands": ["STEM"] },
-        { "text": "Outdoor", "strands": ["GAS", "MARITIME"] },
-        { "text": "Creative Studio", "strands": ["HUMSS"] },
-        { "text": "At Sea", "strands": ["MARITIME"] }
+        {"text":"At a makers’ market","strands":["abm","he"]},
+        {"text":"In a digital newsroom","strands":["humss","ict"]},
+        {"text":"By a busy harbor","strands":["maritime","stem"]},
+        {"text":"In a marine science lab","strands":["stem","maritime"]},
+        {"text":"In a culinary classroom","strands":["he","gas"]},
+        {"text":"At a game startup","strands":["ict","abm"]},
+        {"text":"At a community workshop","strands":["gas","humss"]}
       ]
     },
     {
       "id": "hobbies",
-      "question": "What hobbies do you enjoy?",
+      "question": "Which hobbies sound like fun?",
       "type": "checkbox",
       "choices": [
-        { "text": "Coding or Gaming", "strands": ["ICT"] },
-        { "text": "Reading or Writing", "strands": ["HUMSS"] },
-        { "text": "Playing Sports", "strands": ["GAS", "MARITIME"] },
-        { "text": "Entrepreneurial Activities", "strands": ["ABM"] },
-        { "text": "Exploring Science Projects", "strands": ["STEM"] }
+        {"text":"Exploring unfamiliar places","strands":["gas","humss"]},
+        {"text":"Sailing","strands":["maritime","gas"]},
+        {"text":"Building a custom PC","strands":["ict","stem"]},
+        {"text":"Writing food reviews","strands":["humss","he"]},
+        {"text":"Trying new recipes","strands":["he","abm"]},
+        {"text":"Selling handmade stickers","strands":["abm","ict"]},
+        {"text":"Stargazing","strands":["stem","maritime"]}
       ]
     },
     {
       "id": "teamwork",
-      "question": "Do you prefer working in a team or individually?",
+      "question": "Your group has a deadline. What’s your role?",
       "type": "radio",
       "choices": [
-        { "text": "Team", "strands": ["ABM", "MARITIME", "GAS"] },
-        { "text": "Individual", "strands": ["ICT", "HUMSS", "STEM"] },
-        { "text": "Both", "strands": ["GAS"] }
+        {"text":"Build a working demo","strands":["ict","stem"]},
+        {"text":"Check the evidence","strands":["stem","gas"]},
+        {"text":"Host the awards dinner","strands":["humss","he"]},
+        {"text":"Coordinate the field trip","strands":["gas","maritime"]},
+        {"text":"Set up the venue","strands":["he","abm"]},
+        {"text":"Keep everyone on course","strands":["maritime","humss"]},
+        {"text":"Build a budget spreadsheet","strands":["abm","ict"]}
       ]
     },
     {
       "id": "subjects",
-      "question": "What school subjects do you excel in or enjoy?",
+      "question": "Which classes would you look forward to?",
       "type": "checkbox",
       "choices": [
-        { "text": "Mathematics", "strands": ["STEM", "MARITIME"] },
-        { "text": "Science", "strands": ["STEM", "MARITIME"] },
-        { "text": "English or Literature", "strands": ["HUMSS"] },
-        { "text": "Business Studies", "strands": ["ABM"] },
-        { "text": "Computer Studies", "strands": ["ICT"] }
+        {"text":"Food and beverage service","strands":["he","abm"]},
+        {"text":"A mix of electives","strands":["gas","humss"]},
+        {"text":"Food and travel writing","strands":["humss","he"]},
+        {"text":"Ocean physics","strands":["stem","maritime"]},
+        {"text":"Web development","strands":["ict","stem"]},
+        {"text":"Business analytics","strands":["abm","ict"]},
+        {"text":"Navigation","strands":["maritime","gas"]}
       ]
     },
     {
       "id": "future-goals",
-      "question": "What is your long-term goal?",
+      "question": "What would you love to create?",
       "type": "radio",
       "choices": [
-        { "text": "Becoming a professional in a specialized field", "strands": ["STEM"] },
-        { "text": "Starting my own business", "strands": ["ABM"] },
-        { "text": "Helping others through service or teaching", "strands": ["HUMSS"] },
-        { "text": "Exploring opportunities at sea", "strands": ["MARITIME"] },
-        { "text": "Developing innovative solutions", "strands": ["ICT"] }
+        {"text":"A wave-powered generator","strands":["stem","maritime"]},
+        {"text":"A neighborhood café","strands":["abm","he"]},
+        {"text":"A digital recipe book","strands":["he","ict"]},
+        {"text":"A book that changes minds","strands":["humss","gas"]},
+        {"text":"A useful digital tool","strands":["ict","stem"]},
+        {"text":"A better ferry route","strands":["maritime","abm"]},
+        {"text":"A community learning hub","strands":["gas","humss"]}
       ]
     },
     {
       "id": "values",
-      "question": "What values guide you most in choosing a career?",
+      "question": "What makes a great day for you?",
       "type": "checkbox",
       "choices": [
-        { "text": "Innovation", "strands": ["ICT", "STEM"] },
-        { "text": "Service to Others", "strands": ["HUMSS"] },
-        { "text": "Adventure", "strands": ["GAS", "MARITIME"] },
-        { "text": "Leadership", "strands": ["ABM"] },
-        { "text": "Achievement", "strands": ["STEM", "ABM"] }
+        {"text":"Taking on an adventure","strands":["maritime","gas"]},
+        {"text":"Pitching a social cause","strands":["humss","abm"]},
+        {"text":"Growing an idea into a business","strands":["abm","he"]},
+        {"text":"Exploring new places","strands":["gas","maritime"]},
+        {"text":"Making a system work","strands":["ict","stem"]},
+        {"text":"Making someone feel at home","strands":["he","humss"]},
+        {"text":"Discovering something new","strands":["stem","ict"]}
       ]
     },
     {
       "id": "lifestyle",
-      "question": "What lifestyle best suits you?",
+      "question": "What would your ideal week involve?",
       "type": "radio",
       "choices": [
-        { "text": "Structured and predictable", "strands": ["ABM", "ICT"] },
-        { "text": "Creative and flexible", "strands": ["HUMSS", "GAS"] },
-        { "text": "Active and adventurous", "strands": ["MARITIME", "GAS"] },
-        { "text": "Intellectual and research-oriented", "strands": ["STEM"] }
+        {"text":"Interviewing local chefs","strands":["humss","he"]},
+        {"text":"New horizons with a close crew","strands":["maritime","gas"]},
+        {"text":"Experiments and discoveries","strands":["stem","ict"]},
+        {"text":"Crafting memorable experiences","strands":["he","abm"]},
+        {"text":"Deep focus on a new build","strands":["ict","stem"]},
+        {"text":"A different challenge each day","strands":["gas","humss"]},
+        {"text":"Negotiating global trade","strands":["abm","maritime"]}
       ]
     }
   ]

@@ -1,213 +1,68 @@
-/* Header styles */
-header {
-    background-color: #007BFF;
-    color: white;
-    display: flex;
-    align-items: center;
-    padding: 20px;
-    position: relative;
+body[data-page="quiz"] .quiz-link{display:none}
+body[data-page="quiz"] #nav{grid-column:3;justify-self:end}
+#quiz{max-width:1130px}
+.question{margin:auto;max-width:920px;animation:arrive .32s ease-out}
+@keyframes arrive{from{opacity:.1;transform:translateY(7px)}}
+#quiz h1{text-align:center;font-size:clamp(2rem,3.45vw,3.3rem);text-wrap:balance;outline:none;letter-spacing:-.04em}
+#quiz h1+p{text-align:center;margin:12px auto 28px;font-size:1.08rem}
+.meter{display:flex;align-items:center;justify-content:center;gap:22px;color:var(--purple);font-weight:650;margin-bottom:30px;font-size:.96rem}
+.meter span span{color:var(--muted)}
+.steps{display:flex;gap:5px;width:min(40%,320px)}
+.steps i{flex:1;background:#353855;height:5px;border-radius:9px}
+.steps .done{background:#af92ff;box-shadow:0 0 9px #a478ff55}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.option{position:relative;display:flex;align-items:center;gap:16px;background:#151832ed;border:1px solid #ffffff25;border-radius:18px;cursor:pointer;padding:9px 18px 9px 9px;line-height:1.35;font-weight:600;transition:.2s}
+.option input{position:absolute;width:1px;height:1px;opacity:0}
+.option:has(input:focus-visible){outline:3px solid #66dfff;outline-offset:2px}
+.option img{width:65px;height:60px;object-fit:cover;object-position:50% 35%;border-radius:11px}
+.indicator{margin-left:auto;display:grid;width:21px;height:21px;flex:none;place-items:center;border:1.5px solid #a3aacc91;border-radius:6px}
+.indicator .icon{width:15px;height:15px;opacity:0;stroke-width:3;color:var(--bg)}
+.option:has(input[type="radio"]) .indicator{border-radius:50%}
+.option:hover,.option:has(:checked){border-color:var(--tone);background:color-mix(in srgb,var(--tone) 10%,var(--panel))}
+.option:has(:checked) .indicator{background:var(--tone);border-color:var(--tone)}
+.option:has(:checked) svg{opacity:1}
+.option:has(:disabled){opacity:.48;cursor:default;background:var(--panel);border-color:var(--line)}
+.quiz-actions{margin-top:28px;border-top:1px solid var(--line);padding:22px 0 0;display:flex;align-items:center;gap:15px}
+.quiz-actions .back{margin:0 auto 0 0;min-height:44px}
+.chosen{font-size:.9rem;color:var(--muted);text-align:center}
+#continue{min-width:129px}
+.matches{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.matches h2{min-height:4em}
+.score{display:flex;align-items:center;justify-content:space-between;color:var(--tone);font-weight:650}
+.score b{font:680 1.4rem var(--display)}
+.track{border-radius:8px;background:#ffffff16;margin:8px 0 18px;overflow:hidden}
+.track div{border-radius:8px;height:8px;background:var(--tone);animation:fill 1s ease-out;transform-origin:left}
+@keyframes fill{from{transform:scaleX(0)}}
+.matches p{margin-bottom:22px}
+.matches .secondary{margin-top:auto}
+.method{font-size:.91rem;max-width:700px;text-align:center;margin:24px auto}
+.results .actions{justify-content:center}
+@media(max-width:900px){
+  .matches{gap:12px}
+  .matches .tile-info{padding-inline:14px}
+  .matches .secondary{padding-inline:10px}
+  .matches h2{min-height:5em}
 }
-
-#logo-link {
-    display: flex;
-    align-items: center;
-    position: absolute; /* Place the logo in an absolute position */
-    left: 20px; /* Adjust distance from the left */
+@media(max-width:760px){
+  body[data-page="quiz"] .menu{margin-left:auto}
+  #quiz{max-width:505px;padding-top:24px}
+  #quiz h1{font-size:clamp(1.6rem,6.5vw,2.1rem)}
+  #quiz h1+p{font-size:.95rem;margin:8px 0 16px}
+  .meter{margin-bottom:19px;font-size:.86rem;gap:14px}
+  .options,.matches{grid-template-columns:1fr;gap:8px}
+  .option{gap:11px;font-size:.91rem;padding:6px 12px 6px 6px;border-radius:14px}
+  .option img{width:47px;height:44px;border-radius:9px}
+  .indicator{height:19px;width:19px}
+  .quiz-actions{padding-top:14px;margin-top:18px;gap:8px;flex-wrap:wrap}
+  #continue{min-width:100px;padding:11px 15px}
+  .chosen{font-size:.8rem}
+  .matches{gap:22px}
+  .matches h2{min-height:auto}
+  .matches .tile-info{padding-inline:21px}
+  .matches .cover{height:220px}
 }
-
-#logo {
-    width: 80px;
-    height: auto;
-}
-
-.header-content {
-    margin: 0 auto; /* This will center the header content */
-    text-align: center;
-}
-
-header h1 {
-    margin: 0;
-    font-size: 2em;
-}
-
-header p {
-    font-size: 1.2em;
-    margin-top: 10px;
-}
-
-
-/* Main content styles */
-main {
-    flex: 1;
-    padding: 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#quiz-container {
-    background-color: #ffffff;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    padding: 30px;
-    width: 100%;
-    max-width: 700px;
-    margin: 0 auto;
-    transition: transform 0.3s ease;
-}
-
-#quiz-container:hover {
-    transform: scale(1.02);
-}
-
-/* ... rest of your CSS remains the same ... */
-
-
-h2 {
-    font-size: 1.8em;
-    color: #333;
-    margin-bottom: 20px;
-}
-
-/* Label styles for the quiz */
-label {
-    display: flex;
-    align-items: center;
-    margin: 10px 0;
-    font-size: 1.1em;
-    color: #555;
-    padding: 10px;
-    background-color: #f9f9f9;
-    border-radius: 8px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-
-label:hover {
-    background-color: #f0f4ff; /* Subtle hover effect */
-}
-
-input[type="checkbox"] {
-    margin-right: 15px;
-    transform: scale(1.3); /* Enlarged checkboxes for better accessibility */
-}
-
-/* Navigation button styles */
-#navigation {
-    text-align: center;
-    margin-top: 20px;
-}
-
-#next-btn {
-    background-color: #007BFF; /* Blue background */
-    color: white;
-    border: none;
-    padding: 12px 24px;
-    font-size: 18px;
-    cursor: pointer;
-    border-radius: 6px;
-    transition: background-color 0.3s ease, transform 0.2s ease;
-}
-
-#next-btn:hover {
-    background-color: #0056b3; /* Darker blue on hover */
-    transform: translateY(-3px); /* Slight lift effect */
-}
-
-/* Footer styles */
-footer {
-    background-color: #007BFF; /* Blue background */
-    color: white;
-    text-align: center;
-    padding: 10px;
-    width: 100%;
-}
-
-#result-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    padding: 20px;
-    background-color: #e9f5ff;
-    border-radius: 10px;
-    margin-bottom: 30px;
-}
-
-#result-left {
-    flex: 1;
-    margin-right: 20px;
-}
-
-#result-right {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-#strand-card {
-    padding: 20px; /* Reduced padding */
-    font-size: 26px; /* Increase general font size */
-    width: 300px;
-    height: 450px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    text-align: center;
-    background-size: cover;
-    background-position: center;
-    border: 2px solid #0366d6;
-    border-radius: 10px;
-    color: white;
-}
-
-#strand-card h3 {
-    font-size: 36px; /* Increased title size to cover more space */
-    margin: 0; /* Remove margin to make the text more compact */
-}
-
-#strand-card .btn {
-    font-size: 18px; /* Slightly larger font for the button */
-    padding: 12px 20px; /* Adjusted padding for a more prominent button */
-    margin-top: auto; /* Ensures the button stays at the bottom */
-}
-
-
-#strand-card .btn:hover {
-    background-color: #024ea2;
-}
-    
-
-#result-right {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-canvas {
-    max-width: 450px; /* Increased from 300px */
-    max-height: 450px; /* Increased from 300px */
-    width: 100%;
-}
-
-
-/* Responsive Design */
-@media screen and (max-width: 768px) {
-    #result-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    #result-left {
-        margin-right: 0;
-        margin-bottom: 20px;
-    }
-
-    canvas {
-        max-width: 250px;
-        max-height: 250px;
-    }
+@media(max-width:410px){
+  .chosen{width:100%;order:3}
+  .chosen:empty{display:none}
+  .option{font-size:.88rem}
 }

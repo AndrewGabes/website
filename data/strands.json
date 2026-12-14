@@ -1,455 +1,452 @@
 {
-    "strands": [
-        {
-            "id": "abm",
-            "name": "Accountancy, Business, and Management (ABM)",
-            "description": "A detailed description of ABM strand.",
-            "subjects": {
-                "grade11": {
-                    "firstSemester": [
-                        "Oral Communication",
-                        "General Mathematics",
-                        "Understanding Culture, Society and Politics",
-                        "Earth Science",
-                        "Physical Education and Health 1",
-                        "Organization and Management",
-                        "Personal Development/ Pansariling Kulturang Pilipino",
-                        "Komunikasyon at Pananaliksik sa Wika at Kulturang Pilipino",
-                        "English for Academic and Professional Purposes"
-                    ],
-                    "secondSemester": [
-                        "Reading and Writing",
-                        "Statistics and Probability",
-                        "Physical Science",
-                        "Physical Education and Health 2",
-                        "Pagbabasa at Pagsusuri ng Iba't-ibang Teksto Tungo sa Pananaliksik",
-                        "Empowerment Technologies(E-Tech)",
-                        "Business Math",
-                        "Practical Research 1",
-                        "Fundamentals of Accountacy, Business and Management 1"
-                    ]
-                },
-                "grade12": {
-                    "firstSemester": [
-                        "Pagsulat sa Filipino sa Piling Larangan(Akademik)",
-                        "21st Centurey Literature from the Philippines and the World",
-                        "Introduction to the Philosophy of the Human Person/Pambungod sa Pilosopiya ng Tao",
-                        "Practical Research 2",
-                        "Fundamentals of Accountancy, Business and Management 2",
-                        "Principles of Marketing",
-                        "Business Finance",
-                        "Physical Education and Health 3"
-                    ],
-                    "secondSemester": [
-                        "Contemporary Philippines Arts from the Regions",
-                        "Media and Information Literacy",
-                        "Applied Economics",
-                        "Entrepreneurship",
-                        "Inquiries,Investigation and Immerion (Research Activity/Culminating Activity)",
-                        "Business Ethics and Social Responsibility",
-                        "Work Immersion/ Research/ Career Advocacy/ Culminating Activity",
-                        "Physical Education 4"
-                    ]
-                }
-            },
-            "courses": [
-                "BS Accountancy",
-                "BS Entreprenuership",
-                "BS Accounting Technology",
-                "BS Business Management",
-                "BS Business Administration",
-                "BS Finance",
-                "BS Economics",
-                "BS Customs Administratons",
-                "BS Legal Management",
-                "BS Human Resources Management",
-                "BS Community Development",
-                "BS Hotel and Restaurant Management"
-            ],
-            "links": [
-                {
-                    "type": "Facebook",
-                    "url": "https://www.facebook.com/your-suborg-page"
-                }
-            ],
-            "backgroundImage":"images/abm.png"
+  "strands": [
+    {
+      "id": "stem",
+      "code": "STEM",
+      "name": "Science, Technology, Engineering and Mathematics",
+      "color": "#51ddff",
+      "icon": "atom",
+      "backgroundImage": "images/posters/stem.webp",
+      "sceneImage": "images/scenes/stem.webp",
+      "description": "Ever taken something apart just to see how it works? Test a theory, model a problem and build a prototype you can put through its paces.",
+      "traits": [
+        "Curious",
+        "Analytical",
+        "Persistent"
+      ],
+      "project": "Design an insulated lunch box. Measure how quickly ice melts in each version, then use the results to improve your design.",
+      "subjects": {
+        "grade11": {
+          "firstSemester": [
+            "Precalculus",
+            "Earth and life science",
+            "General mathematics"
+          ],
+          "secondSemester": [
+            "Basic calculus",
+            "General chemistry",
+            "Practical research"
+          ]
         },
-        {
-            "id": "gas",
-            "name": "General Academic Strand (GAS)",
-            "description": "A detailed description of GAS strand.",
-            "subjects": {
-                "grade11": {
-                    "firstSemester": [
-                        "Oral Communication in Context",
-                        "General Mathematics",
-                        "Komunikasyon at Pananaliksik sa Wika at Kulturang Pilipino",
-                        "Earth Science",
-                        "Physical Education 1",
-                        "Understanding Culture, Society and Politics",
-                        "Introduction to the Philosophy of the Human Person/Pambungod sa Pilosopiya ng Tao",
-                        "Empowerment Technologies(E-Tech)"  
-                    ],
-                    "secondSemester": [
-                        "Reading and Writing",
-                        "Statistics and Probability",
-                        "Physical Science",
-                        "Physical Education and Health 2",
-                        "Pagbabasa at Pagsusuri ng Iba't-ibang Teksto Tungo sa Pananaliksik",
-                        "Personal Development/ Pansariling Kaunlaran",
-                        "Organization and Management",
-                        "Entrepreneurship",
-                        "Practical Research 1"
-                    ]
-                },
-                "grade12": {
-                    "firstSemester": [
-                        "English for Academic and Professional Purposes",
-                        "21st Centurey Literature from the Philippines and the World",
-                        "Disaster Readiness and Risk Reduction",
-                        "Humanities 1 (Trends, Networks and Critical Thinking in the 21st Century Culture)",
-                        "Practical Research 2",
-                        "Philippine Politics and Government",
-                        "Elective 1(Business Math, Principles of Marketing, or Fundamentals of Accountancy and Business Management 1)",
-                        "Physical Education and Health 3"
-                    ],
-                    "secondSemester": [
-                        "Media and Information Literacy",
-                        "Physical Education 4",
-                        "Pagsulat sa Filipino sa Piling Larangan(Akademik)", 
-                        "Humanities 2 (Creative Writing/Malikhain Pagsulat)",
-                        "Elective 2 (Contact Center Services, or Tour Guiding)",
-                        "Inquiries,Investigation and Immerion (Research Activity/Culminating Activity)",
-                        "Work Immersion/ Research/ Career Advocacy/ Culminating Activity"
-                    ]
-                }
-            },
-            "courses": [
-                "Bachelor of General Education",
-                "Bachelor of Elementary Education",
-                "Bachelor of Early Childhoon Education",
-                "Bachelor of Special Needs Education",
-                "Bachelor of Secondary Education",
-                "BS Environmental Management",
-                "BSBA Operations Management",
-                "BA Management Economics",
-                "BS Management Information System",
-                "BS Applied Economics"
-            ],
-            "links": [
-                {
-                    "type": "Facebook",
-                    "url": "https://www.facebook.com/your-suborg-page"
-                }
-            ],
-            "backgroundImage":"images/gas.png"
-        },
-        {
-            "id": "humss",
-            "name": "Humanities and Social Sciences (HUMSS)",
-            "description": "A detailed description of HUMSS strand.",
-            "subjects": {
-                "grade11": {
-                    "firstSemester": [
-                        "Oral Communication",
-                        "English for Academic and Professional Purposes",
-                        "Komunikasyon at Pananaliksik sa Wika at Kulturang Pilipino",
-                        "General Mathematics",
-                        "Earth Science",
-                        "Contemporary Philippine Arts from the Regions",
-                        "Understanding Culture, Society and Politics",
-                        "Empowerment Technologies(E-Tech)",
-                        "Physical Education and Health 1"
-                    ],
-                    "secondSemester": [
-                        "Reading and Writing",
-                        "21st Century Literature from the Philippines and the World",
-                        "Statistics and Probability",
-                        "Physical Education 2",
-                        "Pagbabasa at Pagsusuri ng Iba't-ibang Teksto Tungo sa Pananaliksik",
-                        "Personal Development/ Pansariling Kaunlaran",
-                        "Practical Research 1",
-                        "Introduction to World Religious and Belief Systems",
-                        "Discipline and Ideas in the Social Sciences"
-                    ]
-
-                },
-                "grade12": {
-                    "firstSemester": [
-                        "Media and Information Literacy",
-                        "Pagsulat sa Filipino sa Piling Larangan(Akademik)",
-                        "Practical Research 2",
-                        "Introduction to the Philosophy of the Human Person/Pambungad sa Pilosopiya ng Tao",
-                        "Creative Writing/ Malikhaing Pagsulat",
-                        "Philippine Politics and Governance",
-                        "Discipline and Ideas in the Applied Social Sciences",
-                        "Physical Education and Health 3"
-                    ],
-                    "secondSemester": [
-                        "Creative Nonfiction: The Literary Essay",
-                        "Physical Science",
-                        "Trends, Networks and Critical THinking in the 21st Century Culture",
-                        "Community Engagement, Soliditary and Citizenship",
-                        "Entrepreneurship",
-                        "Inquiries,Investigation and Immerion (Research Activity/Culminating Activity)",
-                        "Work Immersion/ Research/ Career Advocacy/ Culminating Activity",
-                        "Physical Education and Health 4"
-                    ]
-                }
-            },
-            "courses": [
-                "Course 1",
-                "Course 2",
-                "Course 3"
-            ],
-            "links": [
-                {
-                    "type": "Facebook",
-                    "url": "https://www.facebook.com/your-suborg-page"
-                }
-            ],
-            "backgroundImage":"images/humss.png"
-        },
-        {
-            "id": "he",
-            "name": "Home Economics (HE)",
-            "description": "A detailed description of HE strand.",
-            "subjects": {
-                "grade11": {
-                    "firstSemester": [
-                        "Oral Communication",
-                        "Komunikasyon at Pananaliksik sa Wika at Kulturang Pilipino",
-                        "General Mathematics",
-                        "Understanding Culture, Society and Politics",
-                        "Introduction to the Philosophy of the Human Person/Pambungod sa Pilosopiya ng Tao",
-                        "Contemporary Philippine Arts from the Regions",
-                        "Cookery(NC II)",
-                        "Physical Education and Health 2"
-                    ],
-                    "secondSemester": [
-                        "Reading and Writing",
-                        "Pagbabasa at Pagsusuri ng Iba't-ibang Teksto Tungo sa Pananaliksik",
-                        "Statistics and Probability",
-                        "Physical Education and Health 2",
-                        "Practical Research 1",
-                        "Empowerment Technologies(E-Tech)",
-                        "Cookery(NC II)",
-                        "Physical Education and Health 2"
-                    ]
-                },
-                "grade12": {
-                    "firstSemester": [
-                        "English for Academic and Professional Purposes",
-                        "21st Centurey Literature from the Philippines and the World",
-                        "Earth Science",
-                        "Practical Research",
-                        "Entrepreneurship",
-                        "Bread and Pastry Production(NC II)",
-                        "Physical Education and Health 3"
-                    ],
-                    "secondSemester": [
-                        "Media and Information Literacy",
-                        "Physical Education and Health 4",
-                        "Pagsulat sa Filipino sa Piling Larangan(Tech-Voc)",
-                        "Physical Science",
-                        "Inquiries,Investigation and Immerion (Research Activity/Culminating Activity)",
-                        "Food & Beverage Services (NC II)",
-                        "Industry Immersion"
-                    ]
-                }
-            },
-            "courses": [
-                "Lorenz my one and only oppa",
-                "Jhunyzdwynegrapo1234569",
-                "Jamesmatoy420"
-            ],
-            "links": [
-                {
-                    "type": "Facebook",
-                    "url": "https://www.facebook.com/your-suborg-page"
-                }
-            ],
-            "backgroundImage":"images/he.png"
-        },
-        {
-            "id": "stem",
-            "name": "Science and Technology, Engineering, and Mathematics (STEM)",
-            "description": "A detailed description of STEM strand.",
-            "subjects": {
-                "grade11": {
-                    "firstSemester": [
-                        "Oral Communication",
-                        "Komunikasyon at Pananaliksik sa Wika at Kulturang Pilipino",
-                        "General Mathematics",
-                        "Earth and Life Science",
-                        "Physical Education 1",
-                        "Introduction to the Philosophy of the Human Person/Pambungod sa Pilosopiya ng Tao",
-                        "Empowerment Technologies(E-Tech)",
-                        "Pre-Calculus"
-                    ],
-                    "secondSemester": [
-                        "Reading and Writing",
-                        "Statistics and Probability",
-                        "Physical Science(Disaster Readiness and Risk Reduction)",
-                        "Physical Education and Health 2",
-                        "Pagbabasa at Pagsusuri ng Iba't-ibang Teksto Tungo sa Pananaliksik",
-                        "Personal Development/ Pansariling Kaunlaran",
-                        "General Chemistry 1",
-                        "Practical Research 1",
-                        "Basic Calculus"
-                    ]
-
-                },
-                "grade12": {
-                    "firstSemester": [
-                        "21st Centurey Literature from the Philippines and the World",
-                        "General Chemistry 2",
-                        "General Biology 1",
-                        "Media and Information Literacy",
-                        "English for Academic and Professional Purposes",
-                        "Practical Research 2",
-                        "Pagsulat sa Filipino sa Piling Larangan(Akademik)",
-                        "General Physics 1",
-                        "Physical Education and Health 3"
-                    ],
-                    "secondSemester": [
-                        "Contemporary Philippines Arts from the Regions",
-                        "Understand Culture, Society and Politics",
-                        "Entrepreneurship",
-                        "Inquiries,Investigation and Immerion (Research Activity/Culminating Activity)",
-                        "General Physics 2",
-                        "General Biology 2",
-                        "Work Immersion/ Research/ Career Advocacy/ Culminating Activity",
-                        "Physical Education 4"
-                    ]
-                }
-            },
-            "courses": [
-                "Computer Science",
-                "Information Technology",
-                "Software Engineeering"
-            ],
-            "links": [
-                {
-                    "type": "Facebook",
-                    "url": "https://www.facebook.com/your-suborg-page"
-                }
-            ],
-            "backgroundImage":"images/stem.png"
-        },
-        {
-            "id": "ict",
-            "name": "Information and Communication Technology (ICT)",
-            "description": "A detailed description of ICT strand.",
-            "subjects": {
-                "grade11": {
-                    "firstSemester": [
-                        "Oral Communication",
-                        "Komunikasyon at Pananaliksik sa Wika at Kulturang Pilipino",
-                        "General Mathematics",
-                        "Understanding Culture, Society and Politics",
-                        "Physical Education and Health 1",
-                        "Introduction to the Philosophy of the Human Person/Pambungod sa Pilosopiya ng Tao",
-                        "Contemporary Philippine Arts from the Regions",
-                        "Contemporary Hardware Servicing (NC II)",
-                        "Computer Programming (NC IV)"
-                    ],
-                    "secondSemester": [
-                        "Reading and Writing",
-                        "Statistics and Probability",
-                        "Practical Research 1",
-                        "Physical Education 2",
-                        "Pagbabasa at Pagsusuri ng Iba't-ibang Teksto Tungo sa Pananaliksik",
-                        "Contemporary Philippine Arts from the Regions",
-                        "Contemporary Hardware Servicing (NC II)",
-                        "Empowerment Technologies(E-Tech)",
-                        "Personal Development/ Pansariling Kaunlaran"
-                    ]
-                
-                },
-                "grade12": {
-                    "firstSemester": [
-                        "English for Academic and Professional Purposes",
-                        "21st Centurey Literature from the Philippines and the World",
-                        "Earth Science",
-                        "Practical Research 2",
-                        "Entrepreneurship",
-                        "Contemporary Hardware Servicing (NC II)",
-                        "Empowerment Technologies(E-Tech)",
-                        "Physical Education and Health 3"
-                    ],
-                    "secondSemester": [
-                        "Media and Information Literacy",
-                        "Physical Education 4",
-                        "Pagsulat sa Filipino sa Piling Larangan(Tech-Voc)",
-                        "Physical Science",
-                        "Inquiries,Investigation and Immerion (Research Activity/Culminating Activity)",
-                        "Contemporary Hardware Servicing (NC II)",
-                        "Empowerment Technologies(E-Tech)",
-                        "Industry Immersion"
-                    ]
-                }
-            },
-            "courses": [
-                "Computer Science",
-                "Information Technology",
-                "Software Engineering"
-            ],
-            "links": [
-                {
-                    "type": "Facebook",
-                    "url": "https://www.facebook.com/your-suborg-page"
-                }
-            ],
-            "backgroundImage":"images/ict.png"
-        },
-        {
-            "id": "maritime",
-            "name": "MARITIME (MT)",
-            "description": "A detailed description of the maritime strand.",
-            "subjects": {
-                "grade11": {
-                    "firstSemester": [
-                        "Hardware Services",
-                        "Computer-Programming",
-                        "Computer System Services",
-                        "Earth and Life",
-                        "Physical Education 1",
-                        "Reading and Writing"
-                    ],
-                    "secondSemester": [
-                        "Understand Culture, Society and Politics",
-                        "Statistics and Probability",
-                        "Physical Science",
-                        "Physical Education 2",
-                        "Pagbabasa at Pagsusuri ng Iba't-ibang Teksto Tungo sa Pananaliksik"
-                    ]
-                },
-                "grade12": {
-                    "firstSemester": [
-                        "21st Century",
-                        "General Mathematics",
-                        "Practical Research",
-                        "Oral Communication in Context"
-                    ],
-                    "secondSemester": [
-                        "Media and Information Literacy",
-                        "Physical Education 3"
-                    ]
-                }
-            },
-            "courses": [
-                "Course 1",
-                "Course 2",
-                "Course 3"
-            ],
-            "links": [
-                {
-                    "type": "Facebook",
-                    "url": "https://www.facebook.com/JhunyzGwapo14343"
-                }
-            ],
-            "backgroundImage":"images/marine.png"
+        "grade12": {
+          "firstSemester": [
+            "General physics",
+            "General biology",
+            "Statistics"
+          ],
+          "secondSemester": [
+            "Research project",
+            "Engineering design",
+            "Work immersion"
+          ]
         }
-    ]
+      },
+      "paths": [
+        {
+          "course": "Civil Engineering",
+          "career": "Civil engineer",
+          "example": "Design a bridge that can handle a busy commute."
+        },
+        {
+          "course": "Biology",
+          "career": "Field biologist",
+          "example": "Track how a local habitat changes across seasons."
+        },
+        {
+          "course": "Applied Mathematics",
+          "career": "Data analyst",
+          "example": "Turn a city’s traffic counts into a clearer bus schedule."
+        }
+      ],
+      "skills": [
+        "Experiment design",
+        "Data analysis",
+        "Mathematical modeling"
+      ]
+    },
+    {
+      "id": "ict",
+      "code": "ICT",
+      "name": "Information and Communication Technology",
+      "color": "#bd8bff",
+      "icon": "code",
+      "backgroundImage": "images/posters/ict.webp",
+      "sceneImage": "images/scenes/ict.webp",
+      "description": "Build the tools you wish existed. You’ll move between writing code, connecting devices and figuring out why something that worked yesterday suddenly broke.",
+      "traits": [
+        "Inventive",
+        "Logical",
+        "Detail-oriented"
+      ],
+      "project": "Build a tiny game for a classmate. Watch them play without instructions, then fix the first thing that confuses them.",
+      "subjects": {
+        "grade11": {
+          "firstSemester": [
+            "Computer systems",
+            "Programming fundamentals",
+            "Digital tools"
+          ],
+          "secondSemester": [
+            "Web development",
+            "Hardware servicing",
+            "Practical research"
+          ]
+        },
+        "grade12": {
+          "firstSemester": [
+            "Networks",
+            "Database design",
+            "Interface design"
+          ],
+          "secondSemester": [
+            "Software project",
+            "Troubleshooting",
+            "Industry immersion"
+          ]
+        }
+      },
+      "paths": [
+        {
+          "course": "Computer Science",
+          "career": "Software developer",
+          "example": "Build and test new features for an app."
+        },
+        {
+          "course": "Information Technology",
+          "career": "Network specialist",
+          "example": "Keep a school’s devices connected."
+        },
+        {
+          "course": "Multimedia Arts",
+          "career": "Interface designer",
+          "example": "Make a confusing website easier to use."
+        }
+      ],
+      "skills": [
+        "Coding",
+        "Network setup",
+        "Interface design"
+      ]
+    },
+    {
+      "id": "abm",
+      "code": "ABM",
+      "name": "Accountancy, Business and Management",
+      "color": "#5ae5ac",
+      "icon": "chart",
+      "backgroundImage": "images/posters/abm.webp",
+      "sceneImage": "images/scenes/abm.webp",
+      "description": "Turn a small idea into a working business. Get to know your customers, figure out what things cost and decide when an idea is worth the investment.",
+      "traits": [
+        "Enterprising",
+        "Organized",
+        "Strategic"
+      ],
+      "project": "Plan a pop-up shop. Calculate the cost per item, set a price and work out how many sales it takes to break even.",
+      "subjects": {
+        "grade11": {
+          "firstSemester": [
+            "Organization and management",
+            "General mathematics",
+            "Oral communication"
+          ],
+          "secondSemester": [
+            "Business math",
+            "Accounting fundamentals",
+            "Statistics"
+          ]
+        },
+        "grade12": {
+          "firstSemester": [
+            "Marketing principles",
+            "Business finance",
+            "Practical research"
+          ],
+          "secondSemester": [
+            "Applied economics",
+            "Business ethics",
+            "Enterprise project"
+          ]
+        }
+      },
+      "paths": [
+        {
+          "course": "Accountancy",
+          "career": "Accountant",
+          "example": "Follow the money and prepare a clear set of financial records."
+        },
+        {
+          "course": "Marketing Management",
+          "career": "Brand strategist",
+          "example": "Find out why people pick one product over another."
+        },
+        {
+          "course": "Entrepreneurship",
+          "career": "Business owner",
+          "example": "Test a product with real customers and build a team."
+        }
+      ],
+      "skills": [
+        "Budgeting",
+        "Market research",
+        "Financial analysis"
+      ]
+    },
+    {
+      "id": "maritime",
+      "code": "MT",
+      "name": "Maritime",
+      "color": "#7faaff",
+      "icon": "anchor",
+      "backgroundImage": "images/posters/maritime.webp",
+      "sceneImage": "images/scenes/maritime.webp",
+      "description": "Learn to read the sea, the weather and your crew. Practice plotting routes, communicating under pressure and understanding the machines that keep ships moving.",
+      "traits": [
+        "Adventurous",
+        "Dependable",
+        "Observant"
+      ],
+      "project": "Plot a paper route between two islands. Mark landmarks and explain how a weather change would affect your plan.",
+      "subjects": {
+        "grade11": {
+          "firstSemester": [
+            "Maritime orientation",
+            "Earth science",
+            "General mathematics"
+          ],
+          "secondSemester": [
+            "Chart reading",
+            "Weather and climate",
+            "Oral communication"
+          ]
+        },
+        "grade12": {
+          "firstSemester": [
+            "Marine systems",
+            "Navigation principles",
+            "Applied physics"
+          ],
+          "secondSemester": [
+            "Team communication",
+            "Maritime research",
+            "Work immersion"
+          ]
+        }
+      },
+      "paths": [
+        {
+          "course": "Marine Transportation",
+          "career": "Deck officer",
+          "example": "Plan a voyage and coordinate the bridge team."
+        },
+        {
+          "course": "Marine Engineering",
+          "career": "Marine engineer",
+          "example": "Keep propulsion and power systems running."
+        },
+        {
+          "course": "Logistics Management",
+          "career": "Port coordinator",
+          "example": "Organize the movement of goods between land and sea."
+        }
+      ],
+      "skills": [
+        "Chart reading",
+        "Route planning",
+        "Crew communication"
+      ]
+    },
+    {
+      "id": "he",
+      "code": "HE",
+      "name": "Home Economics",
+      "color": "#ffd06a",
+      "icon": "chef",
+      "backgroundImage": "images/posters/he.webp",
+      "sceneImage": "images/scenes/he.webp",
+      "description": "Make something people will remember, from a carefully plated dessert to a welcoming guest experience. Learn how planning and practical craft work together.",
+      "traits": [
+        "Hands-on",
+        "Attentive",
+        "Resourceful"
+      ],
+      "project": "Design a café menu on a fixed budget. Test one recipe, price the portions and run a miniature service with friends.",
+      "subjects": {
+        "grade11": {
+          "firstSemester": [
+            "Cookery basics",
+            "Food preparation",
+            "General mathematics"
+          ],
+          "secondSemester": [
+            "Menu planning",
+            "Guest service",
+            "Practical research"
+          ]
+        },
+        "grade12": {
+          "firstSemester": [
+            "Bread and pastry",
+            "Entrepreneurship",
+            "Event planning"
+          ],
+          "secondSemester": [
+            "Food and beverage service",
+            "Hospitality project",
+            "Industry immersion"
+          ]
+        }
+      },
+      "paths": [
+        {
+          "course": "Culinary Arts",
+          "career": "Chef",
+          "example": "Develop a menu and lead a kitchen during service."
+        },
+        {
+          "course": "Hospitality Management",
+          "career": "Guest experience manager",
+          "example": "Create a smooth stay from check-in to departure."
+        },
+        {
+          "course": "Tourism Management",
+          "career": "Event planner",
+          "example": "Bring venues, people and schedules together."
+        }
+      ],
+      "skills": [
+        "Menu design",
+        "Food preparation",
+        "Guest service"
+      ]
+    },
+    {
+      "id": "gas",
+      "code": "GAS",
+      "name": "General Academic Strand",
+      "color": "#ff89c5",
+      "icon": "compass",
+      "backgroundImage": "images/posters/gas.webp",
+      "sceneImage": "images/scenes/gas.webp",
+      "description": "Keep several doors open. Mix subjects from different fields, try unfamiliar electives and discover the connections between people, science and business.",
+      "traits": [
+        "Adaptable",
+        "Open-minded",
+        "Versatile"
+      ],
+      "project": "Map a neighborhood problem. Interview residents, graph what you learn and pitch a solution that fits a small budget.",
+      "subjects": {
+        "grade11": {
+          "firstSemester": [
+            "Earth science",
+            "General mathematics",
+            "Oral communication"
+          ],
+          "secondSemester": [
+            "Statistics",
+            "Organization and management",
+            "Research methods"
+          ]
+        },
+        "grade12": {
+          "firstSemester": [
+            "Humanities",
+            "Politics and governance",
+            "Business elective"
+          ],
+          "secondSemester": [
+            "Creative writing",
+            "Applied economics",
+            "Community project"
+          ]
+        }
+      },
+      "paths": [
+        {
+          "course": "Elementary Education",
+          "career": "Teacher",
+          "example": "Design hands-on lessons that connect several subjects."
+        },
+        {
+          "course": "Environmental Management",
+          "career": "Sustainability coordinator",
+          "example": "Help a community measure and reduce waste."
+        },
+        {
+          "course": "Public Administration",
+          "career": "Program coordinator",
+          "example": "Organize projects around a neighborhood’s needs."
+        }
+      ],
+      "skills": [
+        "Research",
+        "Public speaking",
+        "Project planning"
+      ]
+    },
+    {
+      "id": "humss",
+      "code": "HUMSS",
+      "name": "Humanities and Social Sciences",
+      "color": "#ff9965",
+      "icon": "book",
+      "backgroundImage": "images/posters/humss.webp",
+      "sceneImage": "images/scenes/humss.webp",
+      "description": "Explore how stories change minds and how communities change over time. Listen closely, question assumptions and find your voice in writing and debate.",
+      "traits": [
+        "Empathetic",
+        "Expressive",
+        "Reflective"
+      ],
+      "project": "Record a short audio documentary about a local tradition. Interview two generations and weave their stories together.",
+      "subjects": {
+        "grade11": {
+          "firstSemester": [
+            "Oral communication",
+            "Culture and society",
+            "Contemporary arts"
+          ],
+          "secondSemester": [
+            "Social sciences",
+            "World religions",
+            "Practical research"
+          ]
+        },
+        "grade12": {
+          "firstSemester": [
+            "Creative writing",
+            "Politics and governance",
+            "Philosophy"
+          ],
+          "secondSemester": [
+            "Creative nonfiction",
+            "Community engagement",
+            "Media literacy"
+          ]
+        }
+      },
+      "paths": [
+        {
+          "course": "Communication",
+          "career": "Journalist",
+          "example": "Interview people and explain the story behind a headline."
+        },
+        {
+          "course": "Psychology",
+          "career": "Research assistant",
+          "example": "Study patterns in how people make decisions."
+        },
+        {
+          "course": "Social Work",
+          "career": "Community organizer",
+          "example": "Connect residents with services and shared projects."
+        }
+      ],
+      "skills": [
+        "Interviewing",
+        "Critical reading",
+        "Creative writing"
+      ]
+    }
+  ]
 }

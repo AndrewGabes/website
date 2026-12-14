@@ -1,44 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Strand Details</title>
-    <link rel="stylesheet" href="css/strand-details.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b20">
+  <style>@view-transition { navigation: auto }</style>
+  <title>Your roadmap · RhoadMap</title>
+  <link rel="icon" href="images/compass.svg">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/outfit.woff2">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/strand-details.css">
+  <script defer src="js/shared.js"></script>
+  <script defer src="js/strand-details.js"></script>
 </head>
-<body>
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <a href="index.html" id="logo-link">
-            <img src="images/logo.png" alt="UCLM Logo" id="logo">
-        </a>
-        <ul class="main-nav">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="quiz.html">Take a Quiz</a></li>
-        </ul>
-    </nav>
-
-    
-
-    <!-- Strand Details -->
-    <main>
-        <div class="strand-details" id="strand-details">
-            <h2 id="strand-name"></h2>
-            <p class="strand-description" id="strand-description"></p>
-
-            <!-- Tab Buttons -->
-            <div class="tab-buttons"></div>
-
-            <!-- Tab Content -->
-            <div class="tab-content"></div>
-        </div>
-    </main>
-
-    <footer>
-        <p>&copy; 2024 UCLM Senior High School</p>
-    </footer>
-
-    <script src="js/strand-details.js"></script>
+<body data-page="strand-details">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="sky" aria-hidden="true"></div>
+  <header class="header"></header>
+  <main id="main">
+    <noscript>Turn on JavaScript to use RhoadMap.</noscript>
+    <article id="strand-details" class="container"><p class="loading" role="status">Loading roadmap…</p></article>
+  </main>
+  <footer></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
